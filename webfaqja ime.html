@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tregu i Fermereve</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a class="logo" href="#kryefaqja">🌱 Tregu i Fermereve</a>
+
+            <div class="nav-links">
+                <a href="#rreth">Rreth nesh</a>
+                <a href="#produktet">Produktet</a>
+                <a href="#kontakti">Kontakti</a>
+            </div>
+        </nav>
+
+        <section class="hero" id="kryefaqja">
+            <p class="eyebrow">Te fresketa • Vendore • Natyrale</p>
+
+            <h1>Direkt nga ferma<br>ne tryezen tuaj.</h1>
+
+            <p class="hero-text">
+                Mbeshtet fermeret vendore dhe zbulo
+                shijen e produkteve të fresketa.
+            </p>
+
+            <a class="main-button" href="#produktet">
+                Shiko produktet
+            </a>
+        </section>
+    </header>
+
+    <main>
+
+        <section class="section about" id="rreth">
+            <div>
+                <p class="eyebrow">Kush jemi ne?</p>
+
+                <h2>Një treg për prodhimet vendore</h2>
+
+                <p>
+                    Tregu i Fermereve është nje faqe informuese
+                    qe prezanton produkte bujqesore të fresketa
+                    dhe ndihmon vizitorët te njihen me punen
+                    e fermereve lokale.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <span class="big-icon">🥕</span>
+
+                <h3>Mbështet prodhuesit lokale</h3>
+
+                <p>
+                    Kur zgjedhim produkte vendore, ndihmojme
+                    ekonomine lokale dhe fermeret e komunitetit.
+                </p>
+            </div>
+        </section>
+
+        <section class="section products-section" id="produktet">
+
+            <p class="eyebrow">Çfare ofrojme?</p>
+
+            <h2>Produktet tona</h2>
+
+            <p class="section-intro">
+                Zgjidh nje kategori per te pare produktet.
+            </p>
+
+            <div class="filters">
+                <button class="filter active" data-category="tegjitha">
+                    Te gjitha
+                </button>
+
+                <button class="filter" data-category="perime">
+                    Perime
+                </button>
+
+                <button class="filter" data-category="fruta">
+                    Fruta
+                </button>
+
+                <button class="filter" data-category="bulmet">
+                    Bulmet
+                </button>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card" data-category="perime">
+                    <div class="product-image">🍅</div>
+                    <h3>Domate të fresketa</h3>
+                    <p>Te pjekura dhe të kultivuara nga fermeret vendore.</p>
+                    <span class="price">1.50 € / kg</span>
+                </article>
+
+                <article class="product-card" data-category="perime">
+                    <div class="product-image">🥒</div>
+                    <h3>Kastravecë</h3>
+                    <p>Produkte te fresketa per sallata dhe ushqime të perditshme.</p>
+                    <span class="price">1.00 € / kg</span>
+                </article>
+
+                <article class="product-card" data-category="fruta">
+                    <div class="product-image">🍎</div>
+                    <h3>Molle vendore</h3>
+                    <p>Molle të fresketa, me shije te embel dhe natyrale.</p>
+                    <span class="price">1.20 € / kg</span>
+                </article>
+
+                <article class="product-card" data-category="fruta">
+                    <div class="product-image">🍓</div>
+                    <h3>Luleshtrydhe</h3>
+                    <p>Fruta sezonale te zgjedhura me kujdes.</p>
+                    <span class="price">2.50 € / kg</span>
+                </article>
+
+                <article class="product-card" data-category="bulmet">
+                    <div class="product-image">🧀</div>
+                    <h3>Djathe shtëpie</h3>
+                    <p>Djathe tradicional i pergatitur nga qumeshti.</p>
+                    <span class="price">5.00 € / kg</span>
+                </article>
+
+                <article class="product-card" data-category="bulmet">
+                    <div class="product-image">🥛</div>
+                    <h3>Qumesht i freskët</h3>
+                    <p>Qumesht nga fermat e zones.</p>
+                    <span class="price">1.00 € / liter</span>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="contact-section" id="kontakti">
+
+            <div class="section contact-content">
+
+                <div>
+                    <p class="eyebrow">Na kontakto</p>
+
+                    <h2>Ke ndonje pyetje?</h2>
+
+                    <p>
+                        Ploteso formularin dhe mesazhi yt
+                        do te shfaqet ne faqe.
+                    </p>
+                </div>
+
+                <form id="contactForm">
+
+                    <label for="name">Emri</label>
+
+                    <input type="text" id="name"
+                    placeholder="Shkruaj emrin" required>
+
+                    <label for="message">Mesazhi</label>
+
+                    <textarea id="message" rows="4"
+                    placeholder="Shkruaj mesazhin..."
+                    required></textarea>
+
+                    <button class="main-button" type="submit">
+                        Dergo mesazhin
+                    </button>
+
+                    <p id="formResult" class="form-result"></p>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Tregu i Fermereve | Projekt shkollor</p>
+
+        <a href="#kryefaqja">Kthehu lart ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
